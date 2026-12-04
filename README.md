@@ -17,7 +17,7 @@ Inquro is a hiring assessment for engineers and AI researchers who build with AI
 |---|---|
 | [broken-training-run](https://github.com/MoinakNaskar/broken-training-run) | A debugging puzzle: a tiny GPT whose training run looks perfect but hides four silent bugs (look-ahead leak, padded loss, LR schedule, attention scale). Runs on CPU, with checks and a full write-up. |
 | [green-tests-wrong-fix](https://github.com/MoinakNaskar/green-tests-wrong-fix) | Do AI coding agents turn tests green with the wrong fix? 10 fresh tasks with hidden tests, a prompt ablation and confidence intervals. |
-| [indian-contract-clause-classifier](https://github.com/MoinakNaskar/indian-contract-clause-classifier) | InLegalBERT fine-tuned to classify clauses in Indian commercial contracts (arbitration, force majeure, governing law and more), trained on public contracts only. |
+| [indian-contract-clause-classifier](https://github.com/MoinakNaskar/indian-contract-clause-classifier) | InLegalBERT fine-tuned to classify clauses in Indian commercial contracts (arbitration, force majeure, governing law and more), trained on public contracts only. Model on [Hugging Face](https://huggingface.co/Moinaknaskar/indian-contract-clause-classifier). |
 
 Most of my production work (Inquro, LexiReview, client projects) is in private repositories, so it shows up only as private contributions on the graph.
 
@@ -25,6 +25,6 @@ Most of my production work (Inquro, LexiReview, client projects) is in private r
 
 Python · PyTorch · Hugging Face Transformers · TypeScript · Next.js · Node.js · Flutter
 
-## Contact
+## Links
 
-[inquro.co](https://inquro.co)
+[inquro.co](https://inquro.co) · [Hugging Face](https://huggingface.co/Moinaknaskar)
